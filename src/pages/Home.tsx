@@ -78,9 +78,9 @@ const Home = () => {
                     <div className="flex flex-col gap-2 bg-[#F7F9FC] p-8 rounded-lg shadow-sm w-full md:w-[60%]">
                         <h2 className="text-lg md:text-xl font-semibold">Fun Facts About Me</h2>
                         <ul className="list-disc pl-6 text-sm md:text-lg">
-                            <li>I helped managed my families poultry business when i was back in Nigeria.</li>
-                            <li>I enjoy barbering and styling men’s hair in my free time.</li>
-                            <li>I played the Clarinet.</li>
+                            <li>I helped manage my families poultry business when i was back in Nigeria.</li>
+                            <li>I enjoy styling men’s hair in my free time.</li>
+                            <li>I play the Clarinet.</li>
                             <li>I enjoy watching Anime and playing games.</li>
                         </ul>
 
